@@ -1,0 +1,795 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "create": "Créer",
+    "back": "Retour",
+    "next": "Suivant",
+    "submit": "Soumettre",
+    "confirm": "Confirmer",
+    "close": "Fermer",
+    "search": "Rechercher",
+    "noResults": "Aucun résultat",
+    "error": "Erreur",
+    "success": "Succès",
+    "or": "ou",
+    "and": "et",
+    "yes": "Oui",
+    "no": "Non",
+    "done": "Terminé",
+    "active": "Actif",
+    "waiting": "En attente",
+    "completed": "Complété",
+    "refresh": "Rafraîchir",
+    "refreshAll": "Tout rafraîchir",
+    "add": "Ajouter",
+    "remove": "Retirer",
+    "test": "Tester",
+    "testing": "Test en cours...",
+    "personal": "Personnel",
+    "external": "Externe",
+    "name": "Nom",
+    "url": "URL",
+    "type": "Type",
+    "category": "Catégorie",
+    "description": "Description",
+    "logo": "Logo",
+    "apply": "Appliquer",
+    "saving": "Enregistrement...",
+    "inProgress": "En cours",
+    "terminated": "Terminé",
+    "completedLabel": "Terminé",
+    "openCalendar": "Ouvrir le calendrier et valider",
+    "step": "Étape",
+    "of": "sur",
+    "input": "Entrée",
+    "output": "Sortie",
+    "days": "jours",
+    "daysTest": "jours (test)",
+    "postsPerDay": "Posts / jour",
+    "invalidConfig": "Configuration invalide"
+  },
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "posts": "Publications",
+    "agents": "Agents",
+    "sources": "Sources",
+    "settings": "Paramètres",
+    "newBrand": "Nouvelle marque",
+    "signOut": "Déconnexion"
+  },
+  "auth": {
+    "login": {
+      "title": "Bon retour",
+      "subtitle": "Connectez-vous à votre compte pour continuer",
+      "email": "Email",
+      "password": "Mot de passe",
+      "forgotPassword": "Mot de passe oublié ?",
+      "signIn": "Se connecter",
+      "signInWithGoogle": "Continuer avec Google",
+      "noAccount": "Pas encore de compte ?",
+      "createOne": "Créer un compte",
+      "or": "ou",
+      "emailPlaceholder": "nom@entreprise.com",
+      "passwordPlaceholder": "Entrez votre mot de passe",
+      "showPassword": "Afficher le mot de passe",
+      "hidePassword": "Masquer le mot de passe"
+    },
+    "signup": {
+      "title": "Créez votre compte",
+      "subtitle": "Commencez à automatiser votre contenu en quelques minutes",
+      "email": "Email",
+      "password": "Mot de passe",
+      "createAccount": "Créer un compte",
+      "signUpWithGoogle": "Continuer avec Google",
+      "hasAccount": "Déjà un compte ?",
+      "signIn": "Se connecter",
+      "or": "ou",
+      "emailPlaceholder": "nom@entreprise.com",
+      "passwordPlaceholder": "Au moins 6 caractères",
+      "passwordHint": "Doit contenir au moins 6 caractères",
+      "checkEmail": "Vérifiez votre email",
+      "emailSent": "Nous avons envoyé un lien de confirmation à",
+      "backToLogin": "Retour à la connexion",
+      "showPassword": "Afficher le mot de passe",
+      "hidePassword": "Masquer le mot de passe"
+    },
+    "branding": {
+      "tagline": "Votre équipe de contenu propulsée par l'IA.",
+      "description": "Automatisez votre présence sur les réseaux sociaux avec des agents intelligents qui créent, valident et publient du contenu sur plusieurs plateformes.",
+      "feature1": "Publication multi-plateformes",
+      "feature2": "Génération de contenu par IA",
+      "feature3": "Processus de validation humaine"
+    }
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "subtitle": "Gérez vos marques et votre contenu",
+    "stats": {
+      "total": "Total",
+      "drafts": "Brouillons",
+      "draftsCount": "{count} brouillons",
+      "pending": "En attente",
+      "published": "Publié",
+      "publishedCount": "{count} publiés"
+    },
+    "brands": {
+      "title": "Marques",
+      "myBrands": "Mes Marques",
+      "noBrands": "Aucune marque",
+      "createFirst": "Créez votre première marque pour commencer à générer du contenu.",
+      "createBrand": "Créer une marque",
+      "noDescription": "Pas de description",
+      "new": "Nouvelle"
+    },
+    "recentPosts": {
+      "title": "Publications récentes",
+      "viewAll": "Voir tout"
+    },
+    "usage": {
+      "title": "Utilisation API",
+      "dailyCalls": "Appels quotidiens",
+      "weeklyCalls": "Appels hebdomadaires",
+      "monthlyCalls": "Appels mensuels",
+      "totalTokens": "Tokens utilisés",
+      "estimatedCost": "Coût estimé",
+      "byModel": "Par modèle",
+      "byProvider": "Par fournisseur"
+    },
+    "completion": {
+      "profileCompleted": "Profil complété",
+      "tasksCompleted": "Tâches réalisées",
+      "displayName": "Nom d'affichage",
+      "company": "Entreprise",
+      "role": "Rôle",
+      "completeProfile": "Compléter le profil",
+      "createBrand": "Créer une marque",
+      "defineNiches": "Définir des niches",
+      "choosePlatforms": "Choisir des plateformes",
+      "addSocialLinks": "Ajouter des liens sociaux",
+      "generateContent": "Générer du contenu",
+      "approvePost": "Approuver un post",
+      "publishPost": "Publier un post"
+    }
+  },
+  "cauris": {
+    "title": "Cauris",
+    "balance": "Solde",
+    "buy": "Acheter des Cauris",
+    "history": "Historique",
+    "noCauris": "Aucun Cauri",
+    "purchase": "Achat",
+    "usage": "Utilisation",
+    "refund": "Remboursement",
+    "bonus": "Bonus",
+    "currentBalance": "Solde actuel",
+    "totalPurchased": "Total acheté",
+    "totalUsed": "Total utilisé",
+    "howItWorks": "Comment ça marche",
+    "description": "1 Cauri = 1 token utilisé pour la génération de contenu par les agents IA.",
+    "unlimited": "Utilisation illimitée pour le moment"
+  },
+  "brand": {
+    "create": {
+      "title": "Créer une marque",
+      "subtitle": "Configurez une nouvelle identité de marque pour la génération de contenu"
+    },
+    "edit": {
+      "title": "Modifier la marque",
+      "generateContent": "Générer du contenu",
+      "channels": "Canaux"
+    },
+    "basic": {
+      "title": "Informations de base",
+      "description": "Nommez et décrivez votre marque",
+      "name": "Nom de la marque",
+      "namePlaceholder": "ex. TakaCode",
+      "type": "Type de marque",
+      "typePersonal": "Marque personnelle",
+      "typeCompany": "Entreprise",
+      "typeCreator": "Créateur / Influenceur",
+      "descriptionLabel": "Description",
+      "descriptionPlaceholder": "De quoi parle cette marque ?"
+    },
+    "strategy": {
+      "title": "Stratégie de contenu",
+      "description": "Définissez le ton et les niches pour la génération de contenu",
+      "tone": "Ton de voix",
+      "tonePlaceholder": "Sélectionnez un ton",
+      "niches": "Niches",
+      "customNiche": "Ajouter une niche personnalisée",
+      "customNichePlaceholder": "Tapez une niche personnalisée...",
+      "selectedNiches": "Niches sélectionnées",
+      "audience": "Public cible",
+      "audiencePlaceholder": "ex. Développeurs, Entrepreneurs, Étudiants"
+    },
+    "platforms": {
+      "title": "Plateformes de publication",
+      "description": "Où cette marque publiera-t-elle du contenu ?"
+    },
+    "socialLinks": {
+      "title": "Liens sociaux & Site web",
+      "description": "Ajoutez le site web et les réseaux sociaux de la marque"
+    },
+    "delete": {
+      "title": "Supprimer la marque",
+      "description": "Êtes-vous sûr de vouloir supprimer cette marque ? Cette action est irréversible."
+    },
+    "toast": {
+      "nameRequired": "Le nom de la marque est requis",
+      "created": "Marque créée avec succès",
+      "creationError": "Erreur lors de la création",
+      "updated": "Marque mise à jour",
+      "updateError": "Erreur lors de la mise à jour",
+      "deleted": "Marque supprimée",
+      "deleteError": "Erreur lors de la suppression",
+      "descriptionGenerated": "Description générée !",
+      "descriptionError": "Erreur lors de la génération",
+      "generateWithAI": "Générer avec l'IA"
+    }
+  },
+  "generate": {
+    "title": "Générer du contenu",
+    "settings": {
+      "title": "Paramètres de génération",
+      "description": "Configurez le contenu à générer",
+      "niche": "Niche",
+      "selectNiche": "Sélectionnez une niche",
+      "noNiches": "Aucune niche définie. Modifiez votre marque pour ajouter des niches.",
+      "language": "Langue",
+      "variations": "Nombre de variations",
+      "instructions": "Instructions supplémentaires",
+      "instructionsPlaceholder": "ex. Concentrez-vous sur les actualités IA, incluez un appel à l'action...",
+      "generate": "Générer du contenu",
+      "running": "Agents en cours..."
+    },
+    "progress": {
+      "title": "Agents en cours...",
+      "strategy": "Agent Stratégie",
+      "research": "Agent Recherche",
+      "content": "Agent Contenu",
+      "visual": "Agent Visuel",
+      "quality": "Agent Contrôle qualité"
+    },
+    "results": {
+      "title": "Résultats du pipeline d'agents",
+      "approved": "Approuvé",
+      "needsRevision": "Nécessite une révision",
+      "coherence": "Cohérence",
+      "tone": "Ton",
+      "engagement": "Engagement",
+      "compliance": "Conformité",
+      "trendsFound": "tendances trouvées",
+      "imagePrompts": "prompts d'images générés"
+    },
+    "posts": {
+      "title": "Publications générées",
+      "noPosts": "Aucune publication générée. Configurez les paramètres et cliquez sur Générer.",
+      "pipelineInfo": "5 agents travailleront ensemble : Stratégie → Recherche → Contenu → Visuel → Qualité",
+      "generating": "Génération du contenu...",
+      "agentsWorking": "Les agents travaillent sur votre contenu",
+      "viewAll": "Voir toutes les publications"
+    }
+  },
+  "posts": {
+    "title": "Publications",
+    "subtitle": "Gérez votre contenu généré",
+    "filters": {
+      "all": "Toutes",
+      "draft": "Brouillon",
+      "pending": "En attente",
+      "approved": "Approuvé",
+      "published": "Publié",
+      "rejected": "Rejeté"
+    },
+    "empty": {
+      "title": "Aucune publication",
+      "description": "Générez du contenu depuis une marque pour voir les publications ici."
+    },
+    "detail": {
+      "content": "Contenu",
+      "actions": "Actions",
+      "submitForReview": "Soumettre pour validation",
+      "approve": "Approuver",
+      "reject": "Rejeter",
+      "publish": "Publier",
+      "created": "Créé",
+      "postUpdated": "Publication mise à jour",
+      "failedToUpdate": "Échec de la mise à jour",
+      "copiedToClipboard": "Copié dans le presse-papier"
+    }
+  },
+  "agents": {
+    "title": "Agents IA",
+    "subtitle": "Rencontrez l'équipe d'agents IA qui travaillent ensemble pour créer votre contenu",
+    "pipeline": {
+      "title": "Pipeline de contenu",
+      "description": "Comment les agents collaborent"
+    },
+    "list": {
+      "strategy": {
+        "name": "Agent Stratégie",
+        "description": "Analyse la marque et détermine la meilleure stratégie de contenu",
+        "responsibilities": [
+          "Analyser l'identité et la voix de la marque",
+          "Sélectionner la niche la plus pertinente",
+          "Définir le type de contenu (post, fil, carrousel)",
+          "Déterminer l'angle créatif",
+          "Suggérer des mots-clés pertinents"
+        ],
+        "input": "Infos de la marque, public cible, plateformes",
+        "output": "Niche, type de contenu, angle, mots-clés, ton"
+      },
+      "research": {
+        "name": "Agent Recherche",
+        "description": "Trouve les tendances, hashtags et sujets pour la création de contenu",
+        "responsibilities": [
+          "Identifier les tendances actuelles dans la niche",
+          "Trouver les hashtags pertinents",
+          "Analyser le contenu des concurrents",
+          "Suggérer des sujets tendance",
+          "Rechercher les préférences du public"
+        ],
+        "input": "Niche, angle, public cible",
+        "output": "Tendances, hashtags, insights concurrentiels, sujets"
+      },
+      "content": {
+        "name": "Agent Contenu",
+        "description": "Génère du contenu engageant pour les réseaux sociaux",
+        "responsibilities": [
+          "Rédiger des publications captivantes",
+          "Appliquer la voix de la marque",
+          "Intégrer les sujets tendance",
+          "Ajouter des hashtags pertinents",
+          "S'assurer que le contenu est authentique et humain"
+        ],
+        "input": "Stratégie, recherche, voix de la marque, langue",
+        "output": "Brouillons de publications prêts pour révision"
+      },
+      "visual": {
+        "name": "Agent Visuel",
+        "description": "Crée des prompts d'images pour accompagner le contenu",
+        "responsibilities": [
+          "Générer des prompts d'images détaillés",
+          "Assurer la cohérence visuelle avec la marque",
+          "Créer des textes alternatifs pour l'accessibilité",
+          "Suggérer des styles et ambiances visuels",
+          "Optimiser pour chaque plateforme"
+        ],
+        "input": "Publications générées, identité de la marque",
+        "output": "Prompts d'images, textes alternatifs"
+      },
+      "quality": {
+        "name": "Agent Contrôle qualité",
+        "description": "Vérifie et assure que le contenu respecte les standards de qualité",
+        "responsibilities": [
+          "Vérifier la cohérence du contenu",
+          "S'assurer que le ton correspond à la voix de la marque",
+          "Évaluer le potentiel d'engagement",
+          "Vérifier la conformité aux directives",
+          "Réviser le contenu si nécessaire"
+        ],
+        "input": "Publications générées, directives de la marque",
+        "output": "Publications approuvées/rejetées, scores, retours"
+      },
+      "publishing": {
+        "name": "Agent Publication",
+        "description": "Publie le contenu approuvé sur les plateformes configurées",
+        "responsibilities": [
+          "Se connecter aux API des réseaux sociaux",
+          "Formatter le contenu pour chaque plateforme",
+          "Planifier les publications",
+          "Gérer les erreurs de publication",
+          "Suivre le statut de publication"
+        ],
+        "input": "Publications approuvées, configurations des canaux",
+        "output": "Publications publiées, réponses des plateformes"
+      },
+      "analytics": {
+        "name": "Agent Analyse",
+        "description": "Analyse les performances et optimise le contenu futur",
+        "responsibilities": [
+          "Suivre les métriques de performance",
+          "Analyser les patterns d'engagement",
+          "Identifier le contenu le plus performant",
+          "Fournir des suggestions d'optimisation",
+          "Générer des rapports de performance"
+        ],
+        "input": "Publications publiées, métriques des plateformes",
+        "output": "Insights, recommandations, rapports"
+      }
+    }
+  },
+  "sources": {
+    "title": "Sources de contenu",
+    "subtitle": "Configurez les sources pour la curation de contenu par IA",
+    "personal": {
+      "title": "Ajouter une source personnelle",
+      "description": "Ajoutez votre propre site web, profils sociaux ou chaînes de marque",
+      "empty": "Aucune source personnelle ajoutée.",
+      "addButton": "Ajouter une source personnelle",
+      "alert": "Les sources personnelles aident l'IA à mieux comprendre votre marque."
+    },
+    "external": {
+      "title": "Ajouter une source externe",
+      "description": "Ajoutez des sites d'actualités, blogs ou flux à surveiller",
+      "empty": "Aucune source externe ajoutée.",
+      "addButton": "Ajouter une source externe"
+    },
+    "presets": {
+      "title": "Ajout rapide",
+      "description": "Ajoutez des sources populaires en un clic"
+    },
+    "active": "Sources actives",
+    "activeCount": "{count} source(s) configurée(s)",
+    "refreshed": "Sources rafraîchies"
+  },
+  "channels": {
+    "title": "Canaux",
+    "subtitle": "Gérez les canaux de publication pour {brandName}",
+    "howTo": {
+      "title": "Comment connecter Telegram",
+      "step1": "Ouvrez Telegram et recherchez",
+      "step2": "Envoyez /newbot et suivez les instructions",
+      "step3": "Copiez le token du bot que vous recevez",
+      "step4": "Collez-le ci-dessous et cliquez sur Ajouter",
+      "openBotFather": "Ouvrir @BotFather"
+    },
+    "add": {
+      "title": "Ajouter un canal",
+      "description": "Connectez un bot Telegram pour publier du contenu",
+      "token": "Token du bot Telegram",
+      "test": "Tester",
+      "testing": "Test en cours..."
+    },
+    "connected": {
+      "title": "Canaux connectés",
+      "count": "{count} canal(aux) configuré(s)",
+      "bot": "Bot Telegram"
+    }
+  },
+  "settings": {
+    "title": "Paramètres",
+    "subtitle": "Gérez votre compte",
+    "profile": {
+      "title": "Profil",
+      "description": "Mettez à jour vos informations personnelles",
+      "name": "Nom d'affichage",
+      "email": "Email",
+      "emailDisabled": "L'email ne peut pas être modifié",
+      "signedInWith": "Connecté avec",
+      "google": "Google",
+      "emailAccount": "Compte email",
+      "save": "Enregistrer les modifications",
+      "saving": "Enregistrement...",
+      "updated": "Profil mis à jour",
+      "passwordResetSent": "Email de réinitialisation envoyé"
+    },
+    "security": {
+      "title": "Sécurité",
+      "description": "Gérez votre mot de passe et les paramètres de sécurité",
+      "resetPassword": "Envoyer un email de réinitialisation"
+    },
+    "danger": {
+      "title": "Zone de danger",
+      "description": "Déconnectez-vous de votre compte",
+      "signOut": "Se déconnecter",
+      "signingOut": "Déconnexion..."
+    }
+  },
+  "onboarding": {
+    "welcome": {
+      "title": "Bienvenue sur TakaContent AI",
+      "subtitle": "Configurez votre compte en quelques étapes pour commencer à générer du contenu avec l'IA.",
+      "cta": "Commencer"
+    },
+    "profile": {
+      "title": "Votre profil",
+      "subtitle": "Dites-nous qui vous êtes",
+      "displayName": "Nom d'affichage",
+      "displayNamePlaceholder": "Votre nom",
+      "company": "Nom de l'entreprise",
+      "companyPlaceholder": "Optionnel",
+      "role": "Votre rôle"
+    },
+    "niches": {
+      "title": "Vos niches",
+      "subtitle": "Sélectionnez les sujets qui vous intéressent",
+      "selectedCount": "{count} niche(s) sélectionnée(s)"
+    },
+    "platforms": {
+      "title": "Plateformes",
+      "subtitle": "Où voulez-vous publier du contenu ?"
+    },
+    "ready": {
+      "title": "Vous êtes prêt !",
+      "subtitle": "Votre compte est configuré. Commencez à créer du contenu avec l'IA.",
+      "selectedNiches": "Niches sélectionnées",
+      "platforms": "Plateformes"
+    },
+    "step": "Étape {current} sur {total}",
+    "back": "Retour",
+    "continue": "Continuer",
+    "finish": "Terminer",
+    "completed": "Onboarding terminé !",
+    "error": "Erreur"
+  },
+  "schedule": {
+    "title": "Calendrier éditorial IA",
+    "subtitle": "Planifiez, validez et publiez automatiquement vos contenus.",
+    "processDue": "Traiter les publications dues",
+    "generatePlanning": "Générer un planning",
+    "stats": {
+      "pending": "En attente",
+      "approved": "Approuvés",
+      "published": "Publiés"
+    },
+    "pendingApproval": "{count} posts en attente de validation",
+    "pendingValidationHint": "Validez par post, par semaine ou par mois.",
+    "approveAll": "Tout approuver",
+    "approveWeek": "Approuver la semaine affichée",
+    "approveMonth": "Approuver le mois affiché",
+    "calendar": "Calendrier",
+    "list": "Liste",
+    "empty": "Aucun post planifié.",
+    "edit": "Editer",
+    "promptAI": "Prompt IA",
+    "approve": "Approuver",
+    "reject": "Rejeter",
+    "cancelled": "Post annulé",
+    "deleted": "Post supprimé",
+    "postApproved": "Post approuvé",
+    "approvedCount": "{count} posts approuvés",
+    "approvedWeekCount": "{count} posts approuvés pour la semaine",
+    "approvedMonthCount": "{count} posts approuvés pour le mois",
+    "noPendingPosts": "Aucun post en attente pour ce filtre",
+    "dialog": {
+      "editTitle": "Editer le post planifié",
+      "editDescription": "Vous pouvez lire et modifier le thème, l'angle et le contenu avant publication.",
+      "theme": "Thème",
+      "angle": "Angle",
+      "objective": "Objectif",
+      "content": "Contenu",
+      "promptEditTitle": "Modifier via prompt IA",
+      "promptEditDescription": "Orientez la modification du post planifié avec une instruction claire.",
+      "modificationType": "Type de modification",
+      "ideaOnly": "Idée uniquement",
+      "postOnly": "Post uniquement",
+      "ideaAndPost": "Idée + post",
+      "instruction": "Instruction",
+      "instructionPlaceholder": "Ex: rends le post plus concret, moins générique, avec un angle orienté résultat.",
+      "themeRequired": "Le thème est obligatoire",
+      "contentRequired": "Le contenu est obligatoire",
+      "instructionRequired": "Ajoutez une instruction",
+      "updateSuccess": "Post planifié mis à jour",
+      "updateError": "Échec de la mise à jour",
+      "aiEditSuccess": "Modification IA appliquée",
+      "revalidationSent": "Nouvelle version envoyée pour validation (Telegram/email)",
+      "aiEditError": "Échec de la modification IA",
+      "saved": "Enregistré",
+      "savedSuccess": "Idée et post mis à jour"
+    },
+    "generate": {
+      "title": "Générer un planning IA",
+      "description": "Définissez la période, la fréquence, les horaires et le mode de validation.",
+      "brand": "Marque *",
+      "brandPlaceholder": "Sélectionnez une marque",
+      "niche": "Niche",
+      "startDate": "Début",
+      "period": "Période",
+      "period7": "7 jours",
+      "period14": "14 jours",
+      "period30": "30 jours",
+      "period60": "60 jours",
+      "frequency": "Fréquence",
+      "tone": "Tonalité",
+      "platformDistribution": "Distribution plateformes",
+      "platformHint": "Le même post sera reformatté automatiquement pour chaque plateforme.",
+      "customDays": "Jours personnalisés",
+      "timeSlots": "Horaires",
+      "approval": "Validation",
+      "generation": "Génération du contenu",
+      "additionalInstructions": "Instructions supplémentaires",
+      "instructionsPlaceholder": "Ex: alterner contenu éducatif et conversion",
+      "generate": "Générer",
+      "generating": "Génération en cours...",
+      "selectBrand": "Sélectionnez une marque",
+      "selectDayError": "Sélectionnez au moins un jour de publication",
+      "selectTimeError": "Sélectionnez au moins un horaire",
+      "plannedCount": "{count} posts planifiés",
+      "planningFailed": "Échec de la planification",
+      "generationError": "Erreur de génération"
+    },
+    "frequencies": {
+      "daily": "Tous les jours",
+      "every_2_days": "Tous les 2 jours",
+      "every_3_days": "Tous les 3 jours",
+      "weekdays": "Lundi au vendredi",
+      "custom_weekdays": "Jours personnalisés"
+    },
+    "approvalModes": {
+      "per_post": "Validation post par post",
+      "weekly": "Validation hebdomadaire",
+      "monthly": "Validation mensuelle"
+    },
+    "generationModes": {
+      "at_publish": "Générer au moment de publier",
+      "now": "Générer maintenant"
+    },
+    "weekdays": {
+      "mon": "Lun",
+      "tue": "Mar",
+      "wed": "Mer",
+      "thu": "Jeu",
+      "fri": "Ven",
+      "sat": "Sam",
+      "sun": "Dim"
+    },
+    "calendarDays": {
+      "sun": "Dim",
+      "mon": "Lun",
+      "tue": "Mar",
+      "wed": "Mer",
+      "thu": "Jeu",
+      "fri": "Ven",
+      "sat": "Sam"
+    },
+    "themeUndefined": "(Thème non défini)",
+    "published": "Publiés",
+    "failed": "Échoués"
+  },
+  "planner": {
+    "title": "Planifier le contenu IA",
+    "settingsTitle": "Paramètres de planification",
+    "settingsDescription": "Choisissez la période, la fréquence, les horaires et le mode de validation.",
+    "interface": "Interface",
+    "simpleMode": "Test rapide (recommandé)",
+    "advancedMode": "Mode avancé",
+    "simpleHint": "Mode test : programme réduit + validation + auto-post à l'heure prévue.",
+    "advancedHint": "Mode avancé : configuration complète du planning avant validation et publication.",
+    "niche": "Niche",
+    "platformDistribution": "Distribution plateformes",
+    "platformHint": "Le même post sera reformatté automatiquement pour chaque plateforme.",
+    "startDate": "Début",
+    "period": "Période",
+    "periodTest2": "2 jours (test)",
+    "periodTest3": "3 jours (test)",
+    "period7": "7 jours",
+    "period14": "14 jours",
+    "period30": "30 jours",
+    "period60": "60 jours",
+    "postsPerDay": "Posts / jour",
+    "frequency": "Fréquence",
+    "customDays": "Jours personnalisés",
+    "firstPost": "Premier post",
+    "interval": "Intervalle (minutes)",
+    "generatedSlots": "Horaires générés",
+    "publishTimeSlots": "Horaires de publication",
+    "validationMode": "Mode de validation",
+    "generationMode": "Mode de génération",
+    "basicTone": "Tonalité de base",
+    "language": "Langue",
+    "additionalInstructions": "Instructions additionnelles",
+    "instructionsPlaceholder": "Ex: focus actu IA + CTA en fin de post",
+    "examples": {
+      "title": "Exemples de posts",
+      "description": "Ajoutez des exemples de posts (texte, URLs de profils ou posts, vidéos) que l'IA analysera avant de générer le contenu.",
+      "typeText": "Texte",
+      "typeUrl": "URL",
+      "typeVideo": "Vidéo",
+      "placeholderText": "Collez un exemple de post…",
+      "placeholderUrl": "https://twitter.com/…",
+      "placeholderVideo": "https://youtube.com/",
+      "add": "Ajouter l'exemple",
+      "remove": "Retirer l'exemple"
+    },
+    "postLength": {
+      "label": "Longueur des posts",
+      "short": "Court (~300-500 caractères, 1 tweet sur X)",
+      "medium": "Moyen (~600-1200 caractères, thread 2-3 tweets sur X)",
+      "long": "Long (~1200-2500 caractères, thread 4-6 tweets sur X)",
+      "hint": "La longueur s'adapte automatiquement aux limites de chaque plateforme (X 280 c./tweet, Instagram 2 200, LinkedIn 3 000...). Sur X, au-delà d'un tweet, le post est publié en thread."
+    },
+    "estimation": "Estimation du planning : {slots} slots x {platforms} plateformes = {total} posts",
+    "dailySchedule": "Horaires quotidiens",
+    "generating": "Planification en cours...",
+    "generate": "Générer le calendrier IA",
+    "planningFailed": "Échec de la planification",
+    "generationError": "Erreur de génération",
+    "selectDayError": "Sélectionnez au moins un jour de publication",
+    "intervalError": "L'intervalle doit être entre 15 et 720 minutes",
+    "intervalOverflow": "L'intervalle choisi dépasse la journée. Réduisez le nombre de posts ou l'intervalle.",
+    "selectTimeError": "Sélectionnez au moins un horaire de publication",
+    "plannedCount": "{count} publications planifiées",
+    "preview": {
+      "title": "Aperçu du planning",
+      "description": "Thématiques proposées par l'IA à valider dans le calendrier.",
+      "empty": "Aucun planning généré pour le moment.",
+      "repeatBadge": "Idée répétée",
+      "editManual": "Modifier manuellement",
+      "editPrompt": "Modifier via prompt",
+      "showMore": "Voir tout le post",
+      "showLess": "Réduire",
+      "contentAtPublish": "Le texte final sera rédigé automatiquement juste avant la publication, à partir de l'idée ci-dessus."
+    },
+    "dialog": {
+      "manualEditTitle": "Editer idée et post",
+      "manualEditDescription": "Lisez puis modifiez le thème, l'angle et le contenu avant validation.",
+      "theme": "Thème",
+      "angle": "Angle",
+      "objective": "Objectif",
+      "postContent": "Contenu du post",
+      "save": "Enregistrer",
+      "promptEditTitle": "Modifier via prompt IA",
+      "promptEditDescription": "Orientez la modification avec un prompt : idée, post, ou les deux.",
+      "modificationType": "Type de modification",
+      "ideaOnly": "Idée uniquement",
+      "postOnly": "Post uniquement",
+      "ideaAndPost": "Idée + post",
+      "instruction": "Instruction",
+      "instructionPlaceholder": "Ex: rends l'idée plus concrète pour PME, ajoute un angle plus actionnable, style plus direct.",
+      "apply": "Appliquer",
+      "themeRequired": "Le thème est obligatoire",
+      "contentRequired": "Le contenu du post est obligatoire",
+      "instructionRequired": "Ajoutez une instruction de modification",
+      "savedSuccess": "Idée et post mis à jour",
+      "saveError": "Échec de la sauvegarde",
+      "refineSuccess": "Post raffiné avec succès",
+      "refineError": "Échec du raffinement"
+    }
+  },
+  "languages": {
+    "en": "Anglais",
+    "fr": "Français",
+    "es": "Espagnol",
+    "de": "Allemand",
+    "pt": "Portugais",
+    "ar": "Arabe",
+    "zh": "Chinois",
+    "ja": "Japonais",
+    "ko": "Coréen",
+    "tr": "Turc",
+    "ru": "Russe",
+    "it": "Italien",
+    "nl": "Néerlandais",
+    "pl": "Polonais",
+    "hi": "Hindi"
+  },
+  "contentLanguages": {
+    "en": "Anglais",
+    "fr": "Français",
+    "es": "Espagnol",
+    "de": "Allemand",
+    "pt": "Portugais",
+    "ar": "Arabe",
+    "zh": "Chinois",
+    "ja": "Japonais",
+    "ko": "Coréen",
+    "tr": "Turc",
+    "ru": "Russe",
+    "it": "Italien",
+    "nl": "Néerlandais",
+    "pl": "Polonais",
+    "hi": "Hindi"
+  },
+  "tones": {
+    "professional": "Professionnel",
+    "friendly": "Amical",
+    "casual": "Décontracté",
+    "humorous": "Humoristique",
+    "inspirational": "Inspirant",
+    "educational": "Éducatif",
+    "technical": "Technique",
+    "bold": "Audacieux",
+    "elegant": "Élégant",
+    "playful": "Ludique",
+    "authoritative": "Autoritaire",
+    "empathetic": "Empathique",
+    "urgent": "Urgent",
+    "luxury": "Luxe",
+    "minimalist": "Minimaliste"
+  }
+}
